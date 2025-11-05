@@ -1,0 +1,7 @@
+{
+  "name": "Absensi QR Sanggar Gantari",
+  "description": "Sistem manajemen absensi siswa komprehensif menggunakan kode QR. Fitur termasuk pelacakan absensi real-time, pendaftaran dan manajemen siswa, pelaporan absensi dengan ekspor PDF/CSV, dan kontrol admin.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
